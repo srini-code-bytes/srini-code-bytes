@@ -1,18 +1,15 @@
 ## Hi there 👋
 
-I'm **Srinivaasan Swaminathan**, a passionate **Full-Stack Developer** with **7 years of IT experience**, including 4 years in software development and 2 years in business analysis.  
+I'm **Srini**, a passionate **Full-Stack Developer** with **7 years of IT experience**, including 4.5 years in software development and 2 years in business analysis.  
 
 ### 🔭 What I Do  
 - **Build Scalable Applications**: Proficient in **Java**, **React**, **Spring Boot**, and **SQL**.  
-- **Cloud Computing**: Skilled in **Google Cloud Platform (GCP)**.  
 - **Frontend & Backend Development**: Experienced in building responsive UI and high-performance backend systems.  
 
 ### 🌱 What I’m Learning  
-- Preparing for **AWS AI Practitioner** Certification.  
-- Exploring **Microservices Architecture** and **Kubernetes**.  
+- Solving a leetcode problem daily.  
 
 ### 👯 Collaboration Interests  
-- Open-source projects in **Java** and **React** ecosystems.  
 - Building modern web applications with **Spring Boot** and **React**.  
 
 ### 📫 How to Reach Me  
