@@ -1,25 +1,24 @@
-## Hi, I'm Srini 👋
+# Srini
 
-Full-stack engineer with **~8 years in IT (5+ in software development)**, focused on building
-React front ends backed by Java / Spring Boot services. I spend most of my time shipping features
-and fixing production bugs, and I'm increasingly working with AI-assisted development tools.
+Software developer working across the stack, mainly with React on the front end and Java and Spring Boot on the back end.
 
-### 🛠️ Tech I work with
-**Frontend:** React · JavaScript · HTML/CSS
-**Backend:** Java · Spring Boot · Node.js / Express
-**Data & Cloud:** SQL · MongoDB · GCP
+## Technologies
 
-### 📌 Featured work
-- **[ecommerce-platform-mern](https://github.com/srini-code-bytes/ecommerce-platform-mern)**: end-to-end e-commerce app (MongoDB, Express, React, Node)
-- **[neetcode-daily-submissions](https://github.com/srini-code-bytes/neetcode-daily-submissions)**: my ongoing DSA practice in Java, committed as I solve
+| Area | Tools |
+|---|---|
+| Front end | React, JavaScript, TypeScript, HTML, CSS |
+| Back end | Java, Spring Boot, Node.js, Express |
+| Data | SQL, MongoDB |
 
-### 🌱 Currently
-- Sharpening data structures & algorithms in Java
-- Exploring how AI coding tools fit into real-world React and Spring Boot workflows
+## Projects
 
-### 🎓 Background
-MS in Computer Science · 2 years in business analysis before moving into development, so I'm
-comfortable working on requirements and with stakeholders, not just writing code.
+- [ecommerce-platform-mern](https://github.com/srini-code-bytes/ecommerce-platform-mern): e-commerce application built with MongoDB, Express, React and Node.js, with an admin panel, PayPal sandbox checkout and an LLM-based chat assistant
 
-### 📫 Reach me
-[LinkedIn](https://linkedin.com/in/srinivaasan-swaminathan) · srinivaasan_s@outlook.com
+## Practice
+
+- [neetcode-daily-submissions](https://github.com/srini-code-bytes/neetcode-daily-submissions): data structures and algorithms in Java
+
+## Currently exploring
+
+- System design, high-level and low-level
+- AI engineering: LLM integration and agents
